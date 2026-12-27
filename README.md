@@ -1,8 +1,32 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="E-commerce API (TypeScript) cover with a sample of its code">
+
 # E-commerce API (TypeScript)
 
-TypeScript e-commerce API: auth, categories, orders, image uploads and SSLCommerz payments. Express and MongoDB.
+**Auth, categories, orders, image uploads and payments for an online store**
 
-**Live:** https://ecommerce-server-ts.vercel.app
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary">
+
+<a href="https://ecommerce-server-ts.vercel.app"><b>Live API</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/ecommerce-with-ts"><b>ecommerce-with-ts</b></a>
+
+</div>
+
+---
+
+## The app it powers
+
+Screens from the Seoul Mirage (TypeScript) store, which uses this API.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/screen-1.webp" alt="Home page"><br><sub>Home page</sub></td>
+<td width="50%"><img src="docs/images/screen-2.webp" alt="Bestsellers and categories"><br><sub>Bestsellers and categories</sub></td>
+</tr>
+</table>
 
 ## Features
 
